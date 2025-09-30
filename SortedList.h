@@ -57,13 +57,14 @@ public:
   //       item is a copy of element at current position.
 
 private:
-  struct NodeT {
+  struct Node {
       T info;
-      NodeT* next;
+      Node* next;
+      Node* prev;
   };
 
   int length;
-  NodeT* head;
+  Node* head;
 };
 
 #include "SortedList.cpp"
